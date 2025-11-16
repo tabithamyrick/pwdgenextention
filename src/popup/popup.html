@@ -1,0 +1,56 @@
+<!-- browser extension for the cyber witch pwd generator -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="popup.css">
+    <title>Cyber Witch Password Generator</title>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🔮 Cyber Witch 🔮</h1>
+            <p class="subtitle">Password Enchantments</p>
+        </div>
+        
+        <div class="spell-controls">
+            <div class="control-group">
+                <label for="length">Spell Length: <span id="lengthValue">12</span></label>
+                <input type="range" id="length" min="8" max="64" value="12">
+            </div>
+            
+            <div class="checkbox-group">
+                <label class="checkbox-label">
+                    <input type="checkbox" id="uppercase" checked>
+                    <span class="checkmark">✨</span> Ancient Runes (A-Z)
+                </label>
+                
+                <label class="checkbox-label">
+                    <input type="checkbox" id="lowercase" checked>
+                    <span class="checkmark">🌙</span> Moon Script (a-z)
+                </label>
+                
+                <label class="checkbox-label">
+                    <input type="checkbox" id="numbers" checked>
+                    <span class="checkmark">🔢</span> Mystic Numbers (0-9)
+                </label>
+                
+                <label class="checkbox-label">
+                    <input type="checkbox" id="symbols" checked>
+                    <span class="checkmark">⚡</span> Dark Symbols (!@#$)
+                </label>
+            </div>
+        </div>
+        
+        <button id="generateBtn" class="spell-button">🧙‍♀️ Cast Spell</button>
+        
+        <div class="result-container">
+            <input type="text" id="passwordResult" placeholder="Your enchanted password will appear here..." readonly>
+            <button id="copyBtn" class="copy-button">📋 Copy Spell</button>
+        </div>
+    </div>
+    
+    <script src="popup.js"></script>
+</body>
+</html>
